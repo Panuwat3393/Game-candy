@@ -1,7 +1,7 @@
 # 🍬 Candy Saving Game Experiment
 
 This project is an **experimental game** designed to study how **framing effects** (gain vs. loss) influence saving behavior.  
-It was built with **React + TypeScript (Vite)** and can be deployed easily on **Vercel/Netlify/GitHub Pages**.
+It was built with **React + TypeScript (Vite)** 
 
 ---
 
